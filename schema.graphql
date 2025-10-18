@@ -1,0 +1,30 @@
+type AppHub_AccountDeployed {
+  id: ID!
+  user: String!
+  smartAccount: String!
+  timestamp: BigInt!
+}
+
+type AppHub_FaucetClaimed {
+  id: ID!
+  user: String!
+  token: String!
+  amount: BigInt!
+  timestamp: BigInt!
+}
+
+type AppHub_FaucetTokenAdded {
+  id: ID!
+  token: String!
+  amount: BigInt!
+}
+
+type AppHub_TransferExecuted {
+  id: ID!
+  user: String!
+  token: String!
+  to: String!
+  amount: BigInt!
+  timestamp: BigInt!
+}
+
